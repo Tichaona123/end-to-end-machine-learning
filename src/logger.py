@@ -1,5 +1,6 @@
 import logging 
 import os
+from src.logger import logging
 from datetime import datetime
 from pathlib import Path
 
@@ -16,3 +17,5 @@ logging.basicConfig(
     
 )
 
+
+  
